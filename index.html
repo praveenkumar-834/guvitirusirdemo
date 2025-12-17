@@ -1,166 +1,498 @@
-<!DOCKTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>Portfolio</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<head>
+  <meta charset="UTF-8">
+  <title>Trabook</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 
+</head>
+<body>
 
-        </head> 
-        <link rel="stylesheet" href="style.css">
-        <body>
-           <!-- Header -->
-    <header class="header">
-        <nav class="nav">
-            <a href="#home">Home</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-        </nav>
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="container nav-wrapper">
+    <div class="logo">Trabook<img src="./images/Vector.png" alt="no_image"></div>
 
-        <div class="logo">
-            Praveen Kumar
-        </div>
-    </header>
- <section id="home" class="home-section">
-        <div class="home-content">
-            <h1>Welcome to My Portfolio</h1>
-            <p>Hi, I'm Praveen Kumar – a passionate Web Developer exploring HTML, CSS, JavaScript, and AWS.</p>
-            
-        </div>
-    </section>
-    <!-- About Section -->
-<section id="about" class="about-section">
-    <div class="about-container">
-        <!-- Left side: Image -->
-        <div class="about-image">
-            <img src="Passport size.jpg" alt="Praveen Kumar">
-        </div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Destination</a>
+      <a href="#">Tour</a>
+      <a href="#">Blog</a>
+    </nav>
 
-        <!-- Right side: Text -->
-        <div class="about-text">
-            <h2>About Me</h2>
-            <p>
-                Hi, I am Praveen Kumar, a passionate Web Developer and MERN Full Stack Developer.
-            </p>
-            <p>
-                Skills: MERN Stack, Web Development, HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, AWS basics.
-            </p>
-        </div>
+    <div class="nav-actions">
+      <a href="#" class="login">Login</a>
+      <button class="btn-primary">Sign up</button>
     </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+
+    <!-- LEFT -->
+    <div class="hero-text">
+      <h1>
+        Get started your <br>
+        exciting <span>journey</span> <br>
+        with us.
+      </h1>
+
+      <p>
+        A team of experienced tourism professionals will provide you with the best advice and tips for your desire place.
+      </p>
+
+      <button class="btn-outline">Discover Now</button>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="hero-visual">
+      <div class="hero-image-placeholder">
+       <img src="./images/man.png"> 
+      </div>
+
+      <!-- <div class="floating-card card-1"><img src="images/Card-2.png" alt="nocard"></div>
+      <div class="floating-card card-2">27K Customer Review</div>
+      <div class="floating-card card-3">Explore Every Corner</div>
+    </div> -->
+
+  </div>
+
+  <!-- SEARCH BAR -->
+  <div class="search-bar">
+    <div class="search-item">
+      <label>Location <img src="./images/arrow.png" alt="no_image"></label>
+      <span>Where are you going</span>
+    </div>
+
+    <div class="search-item">
+      <label>Date <img src="./images/arrow.png" alt="no_image"></label>
+      <span>When you will go</span>
+    </div>
+
+    <div class="search-item">
+      <label>Guest <img src="./images/arrow.png" alt="no_image"></label>
+      <span>Number of guest</span>
+    </div>
+
+    <button class="btn-primary">Explore Now</button>
+  </div>
 </section>
 
-<!-- Skills Section -->
-<section id="skills" class="skills-section">
-    <h2>My Skills</h2>
-    <div class="skills-container">
-        <div class="skill">
-            <i class="fab fa-html5"></i>
-            <p>HTML</p>
-        </div>
-        <div class="skill">
-            <i class="fab fa-css3-alt"></i>
-            <p>CSS</p>
-        </div>
-        <div class="skill">
-            <i class="fab fa-js-square"></i>
-            <p>JavaScript</p>
-        </div>
-        <div class="skill">
-            <i class="fab fa-react"></i>
-            <p>React</p>
-        </div>
-        <div class="skill">
-            <i class="fab fa-node-js"></i>
-            <p>Node.js</p>
-        </div>
-        <div class="skill">
-            <i class="fas fa-server"></i>
-            <p>Express</p>
-        </div>
-        <div class="skill">
-            <i class="fas fa-database"></i>
-            <p>MongoDB</p>
-        </div>
-        <div class="skill">
-            <i class="fas fa-network-wired"></i>
-            <p>AWS Basics</p>
-        </div>
-        <div class="skill">
-            <i class="fas fa-laptop-code"></i>
-            <p>MERN Stack</p>
-        </div>
-        <div class="skill">
-            <i class="fas fa-code"></i>
-            <p>Web Development</p>
-        </div>
-    </div>
-</section>
-<!-- Projects Section -->
-<section id="projects" class="projects-section">
-    <h2>My Projects</h2>
-    <div class="projects-container">
+<!-- ================= THINGS TO DO ================= -->
+<section class="things-section">
+  <div class="container">
 
-        <!-- Project 1 -->
-        <div class="project-card">
-            <img src="portfolio.jpg" alt="Portfolio Website">
-            <h3>Portfolio Website</h3>
-            <p>A personal portfolio website built using HTML, CSS, and JavaScript to showcase my work.</p>
-            <div class="project-buttons">
-                <a href="https://live-demo-link.com" class="btn-project" target="_blank">Live Demo</a>
-                <a href="https://github.com/username/portfolio" class="btn-project" target="_blank">Source Code</a>
+    <div class="things-header">
+      <!-- LEFT TEXT -->
+      <div class="things-text">
+        <h2>Things you need <span>to do</span></h2>
+        <p>
+          We ensure that you'll embark on a perfectly planned,
+          safe vacation at a price you can afford.
+        </p>
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="things-visual">
+        <img src="./images/Element.png" alt="Travel path">
+      </div>
+    </div>
+
+  </div>
+      <div class="todo-grid">
+      <div class="todo-card">
+        <div class="icon-box">
+          <img src="./images/card1.png" alt="no_image">
+        </div>
+        <h3>Sign Up</h3>
+        <p>Completes all the work associated with planning and processing</p>
+      </div>
+
+      <div class="todo-card">
+        <div class="icon-box">
+          <img src="./images/card2.png" alt="no_image">
+        </div>
+        <h3>Worth of Money</h3>
+        <p>After successful access then book from exclusive deals & pricing</p>
+      </div>
+
+      <div class="todo-card">
+        <div class="icon-box">
+          <img src="./images/card3.png" alt="no_image">
+        </div>
+        <h3>Exciting Travel</h3>
+        <p>Start and explore a wide range of exciting travel experience</p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ================= DEALS ================= -->
+<section class="deals-section">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="deals-header">
+      <h2>Exclusive <span>deals & discounts</span></h2>
+      <p>Discover our fantastic early booking discounts<br>
+        & start planning your journey.</p>
+    </div>
+
+    <!-- Cards -->
+    <div class="deals-grid">
+
+      <!-- CARD -->
+      <div class="deal-card">
+        <img src="./images/deal1.png" alt="Madrid">
+
+        <div class="deal-content">
+          <div class="deal-title">
+            <h3>Madrid</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.8</span>
             </div>
-        </div>
+          </div>
 
-        <!-- Project 2 -->
-        <div class="project-card">
-            <img src="calculator.png" alt="Calculator App">
-            <h3>Calculator App</h3>
-            <p>A simple calculator web app using JavaScript for basic arithmetic operations.</p>
-            <div class="project-buttons">
-                <a href="https://live-demo-link.com" class="btn-project" target="_blank">Live Demo</a>
-                <a href="https://github.com/username/calculator" class="btn-project" target="_blank">Source Code</a>
+          <div class="deal-info">
+            <span><i class="fa-solid fa-location-dot"></i> Spain</span>
+            <div class="price">
+              <del>$950</del>
+              <strong>$850</strong>
             </div>
+          </div>
         </div>
+      </div>
 
-        <!-- You can duplicate more project cards here -->
+      <!-- repeat cards -->
+      <div class="deal-card">
+        <img src="./images/deal2.png" alt="Firenze">
+        <button class="book-btn">Book Now</button>
+
+        <div class="deal-content">
+          <div class="deal-title">
+            <h3>Firenze</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.5</span>
+            </div>
+          </div>
+
+          <div class="deal-info">
+            <span><i class="fa-solid fa-location-dot"></i> Italy</span>
+            <div class="price">
+              <del>$850</del>
+              <strong>$750</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    
+<div class="deal-card">
+        <img src="./images/deal3.png" alt="Madrid">
+
+        <div class="deal-content">
+          <div class="deal-title">
+            <h3>Paris</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.4</span>
+            </div>
+          </div>
+
+          <div class="deal-info">
+            <span><i class="fa-solid fa-location-dot"></i> Spain</span>
+            <div class="price">
+              <del>$699</del>
+              <strong>$599</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+<div class="deal-card">
+        <img src="./images/deal4.png" alt="Madrid">
+
+        <div class="deal-content">
+          <div class="deal-title">
+            <h3>London</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.8</span>
+            </div>
+          </div>
+
+          <div class="deal-info">
+            <span><i class="fa-solid fa-location-dot"></i> Spain</span>
+            <div class="price">
+              <del>$850</del>
+              <strong>$599</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- BOTTOM NAVIGATION -->
+    <div class="deal-nav">
+      <button class="nav-btn"><i class="fa-solid fa-arrow-left"></i></button>
+      <button class="nav-btn active"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+
+  </div>
+</section>
+<!-- ================= VACATION PLAN ================= -->
+<section class="vacation-section">
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="vacation-header">
+      <div class="vacation-title">
+        <h2>Best <span>vacation plan</span></h2>
+        <p>
+          Plan your perfect vacation with our travel agency. Choose<br>
+          among hundreds of all-inclusive offers!
+        </p>
+      </div>
+
+      <!-- decorative palm image -->
+      <div class="vacation-decor">
+        <img src="./images/Element (2).png" alt="palm decoration">
+      </div>
+
+      <!-- arrows -->
+      <div class="vacation-nav">
+        <button class="nav-btn"><i class="fa-solid fa-arrow-left"></i></button>
+        <button class="nav-btn active"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+
+    <!-- CARDS -->
+    <div class="vacation-grid">
+
+      <div class="vacation-card">
+        <img src="./images/vac1.jpg" alt="Rome">
+        <div class="vacation-content">
+          <div class="title-price">
+            <h3>Rome, Italy</h3>
+            <span class="price">$5,42k</span>
+          </div>
+          <div class="info-row">
+            <span><i class="fa-solid fa-location-arrow"></i> 10 Days Trip</span>
+            <span class="rating">
+              <i class="fa-solid fa-star"></i> <span>4.8</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="vacation-card">
+        <img src="./images/vac2.png" alt="London">
+        <div class="vacation-content">
+          <div class="title-price">
+            <h3>London,UK</h3>
+            <span class="price">$2,42k</span>
+          </div>
+          <div class="info-row">
+            <span><i class="fa-solid fa-location-arrow"></i> 07 Days Trip</span>
+            <span class="rating">
+              <i class="fa-solid fa-star"></i><span>4.8</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="vacation-card">
+        <img src="./images/vac3.png" alt="Osaka">
+        <div class="vacation-content">
+          <div class="title-price">
+            <h3>Osaka,Japan</h3>
+            <span class="price">$5,42k</span>
+          </div>
+          <div class="info-row">
+            <span><i class="fa-solid fa-location-arrow"></i> 10 Days Trip</span>
+            <span class="rating">
+              <i class="fa-solid fa-star"></i> <span>4.8</span>
+          </div>
+        </div>
+      </div>
 
     </div>
+  </div>
 </section>
 
+<!-- ================= TESTIMONIAL ================= -->
+<section class="ts-next">
+  <div class="ts-container">
 
-<!-- Contact Section -->
-<section id="contact" class="contact-section">
-    <h2>Contact Me</h2>
+    <!-- LEFT CONTENT -->
+    <div class="ts-left">
+      <h2>
+        What people say <br>
+        <span>about us.</span>
+      </h2>
 
-    <!-- Contact Form -->
-    <form class="contact-form">
-        <input type="text" name="name" placeholder="Your Name">
-        <input type="email" name="email" placeholder="Your Email">
-        <textarea name="message" rows="5" placeholder="Your Message"></textarea>
-        <button type="submit" class="btn-send">Send</button>
+      <p>
+        Our Clients send us bunch of smiles with our services
+        and we love them.
+      </p>
+
+      <div class="ts-nav">
+        <button class="ts-btn">&#8592;</button>
+        <button class="ts-btn active">&#8594;</button>
+      </div>
+    </div>
+
+    <!-- RIGHT CARD -->
+    <div class="ts-right">
+
+      <!-- Airplane Decoration -->
+      <img src="./images/Element (3).png" class="ts-decor" alt="airplane">
+
+      <div class="ts-card">
+        <img src="./images/people.png" class="ts-avatar" alt="user">
+
+        <p>
+          “On the Windows talking painted pasture yet its express
+          parties use. Sure last upon he same as knew next.
+          Of believed or diverted no.”
+        </p>
+
+        <h4>Mike Taylor</h4>
+        <span>Lahore, Pakistan</span>
+      </div>
+
+      <!-- Shadow Card -->
+      <div class="ts-card ts-shadow">
+        <h4>Chris Thomas</h4>
+        <span>CEO of Red Button</span>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- ================= BLOG ================= -->
+<section class="blog-section">
+  <div class="blog-container">
+
+    <h2 class="blog-title">
+      Get update with <span>latest blog</span>
+    </h2>
+
+    <div class="blog-cards">
+
+      <div class="blog-card">
+        <img src="./images/blog1.png" alt="">
+        <h3>The Amazing Difference a Year of Travelling.</h3>
+        <p class="date">July 27, 2021</p>
+      </div>
+
+      <div class="blog-card">
+        <img src="./images/blog3.png" alt="">
+        <h3>Travel far enough, you meet yourself.</h3>
+        <p class="date">July 27, 2021</p>
+      </div>
+
+      <div class="blog-card">
+        <img src="./images/blog3.png" alt="">
+        <h3>How to Save Money While Visiting Africa.</h3>
+        <p class="date">July 27, 2021</p>
+      </div>
+
+      <div class="blog-card">
+        <img src="./images/blog4.png" alt="">
+        <h3>Reflections on 5 Months of Travel: Time to Hang</h3>
+        <p class="date">July 27, 2021</p>
+      </div>
+
+    </div>
+
+    <!-- pagination dots -->
+    <div class="blog-dots">
+      <span></span>
+      <span class="active"></span>
+      <span></span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= SUBSCRIBE ================= -->
+<!-- SUBSCRIBE SECTION -->
+<section class="subscribe-section">
+  <div class="subscribe-card">
+
+    <h2>
+      Subscribe and get exclusive <br>
+      deals & offer
+    </h2>
+
+    <form class="subscribe-form">
+      
+      <i class="fa-solid fa-envelope"></i>
+      <input type="email" placeholder="Enter your mail">
+      <button type="submit">Subscribe</button>
     </form>
 
-    <!-- Social Icons -->
-    <div class="social-icons">
-        <a href="https://github.com/username" target="_blank">
-            <i class="fab fa-github"></i>
-        </a>
-        <a href="https://linkedin.com/in/username" target="_blank">
-            <i class="fab fa-linkedin"></i>
-        </a>
-    </div>
+    <!-- Decorative images -->
+    <img src="./images/circle.png" class="decor curve" alt="">
+    <img src="./images/Element (4).png" class="decor palm" alt="">
 
-
+  </div>
 </section>
 
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
 
+    <div class="footer-brand">
+      <h3>Trabook<img src="./images/Vector.png" alt="noimage"></h3>
+      <p>Book your trip in minute, get full Control for much longer.</p>
 
+      <div class="socials">
+        <span><i class="fa-brands fa-facebook-f"></i></span>
+        <span class="active"><i class="fa-brands fa-instagram"></i></span>
+        <span><i class="fa-brands fa-twitter"></i></span>
+      </div>
 
-        </body>
-        </html>
-        
+    </div>
+
+    <div class="footer-links">
+      <h4>Company</h4>
+      <a>About</a>
+      <a>Careers</a>
+      <a>Logistic</a>
+      <a>Privacy & Policy</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Contact</h4>
+      <a>Help/FAQ</a>
+      <a>Press</a>
+      <a>Affiliates</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>More</h4>
+      <a>Press Centre</a>
+      <a>Our Blog</a>
+      <a>Low fare tips</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>Copyright, Trabook 2022. All rights reserved.</span>
+    <span>Terms & Conditions</span>
+  </div>
+</footer>
+</body>
+</html>
