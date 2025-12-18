@@ -3,6 +3,8 @@
   padding: 0;
   box-sizing: border-box;
   font-family: 'Poppins', sans-serif;
+  margin-left: 100px;
+  margin-right: 100px;
   
 }
 h1, h2, h3, h4 {
@@ -570,6 +572,7 @@ body {
   color: #ffb703;
   font-weight: 500;
 }
+
 .rating span{
   color: black;
   font-weight: 500;
@@ -689,11 +692,12 @@ body {
 /* SHADOW CARD */
 .ts-shadow {
   position: absolute;
-  bottom: -50px;
-  right: -50px;
-  width: 80%;
-  opacity: 0.35;
+  bottom: -80px;
+  right: -80px;
+  width: 100%;
+  opacity: 0.38;
   z-index: 1;
+  padding-top: 50px;
 }
 
 
@@ -701,6 +705,7 @@ body {
 .blog-section {
   background: #fffaf7;
   padding: 100px 0;
+  margin-bottom: 100px;
 }
 
 .blog-container {
@@ -770,156 +775,156 @@ body {
 
 .blog-dots .active {
   background: #ff7a2f;
+  margin-bottom: 200px;
 }
 
 /* SUBSCRIBE */
 
-.subscribe-section {
-  background: transparent;
-  padding: 100px 0;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.subscribe-card {
-  width: 800px;
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f7f9fc;
+}
+
+/* FOOTER */
+.footer {
+  padding: 100px 0 50px;
+}
+
+.footer-container {
+  max-width: 1200px;
   margin: auto;
-  background: #ff7a3d;
-  border-radius: 28px;
-  padding: 80px 60px;
-  text-align: center;
-
   position: relative;
-  overflow: hidden; /* VERY IMPORTANT */
 }
 
-/* Heading */
-.subscribe-card h2 {
+/* SUBSCRIBE BOX */
+ .subscribe-box {
+  max-width: 1000px ;
+  background: #ff7a3d;
+  border-radius: 22px;
+  padding: 100px 200px 100px 200px;
+  text-align: center;
+  position: absolute;
+  overflow: hidden;
   color: #fff;
-  font-size: 42px;
+  top: -600px;
+  transform: translateX(20%);
+} 
+
+.subscribe-box h2 {
+  font-size: 36px;
   line-height: 1.3;
-  font-weight: 600;
   margin-bottom: 40px;
 }
 
-/* Form */
+/* FORM */
 .subscribe-form {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
+  max-width: 520px;
+  margin: auto;
   position: relative;
-  z-index: 2;
+  
+}
+
+.subscribe-form i {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
 }
 
 .subscribe-form input {
-  width: 500px;
-  padding: 16px 150px 16px 18px; /* 🔥 right padding added */
-  border-radius: 12px;
+  width: 100%;
+  padding: 18px 120px 18px 48px;
+  border-radius: 14px;
   border: none;
   font-size: 16px;
 }
 
 .subscribe-form button {
   position: absolute;
-  right: 110px;               /* 🔥 inside input */
+  right: 8px;
   top: 50%;
   transform: translateY(-50%);
-  padding: 12px 24px;
-  border-radius: 10px;
+  padding: 14px 26px;
+  border-radius: 12px;
   background: #ff7a3d;
+  border: none;
   color: #fff;
   font-weight: 600;
   cursor: pointer;
-  border: none;
-}
- .subscribe-form i{
-  position: absolute;
-  left: 100px;
-  top: 50%;
-  transform: translateY(-50%);
-  color: #999;
-  font-size: 16px;
-} 
-
-.subscribe-form input {
-  padding-left: 30px; /* space for icon */
 }
 
-/* Decorative images */
+/* DECOR IMAGES */
 .decor {
   position: absolute;
   pointer-events: none;
+}
+
+.circle {
+  width: 350px;
+  left: 10px;
+  bottom: 4px;
   opacity: 0.9;
 }
 
-/* Curve lines – bottom left */
-.curve {
-  width: 420px;
-  left: -120px;
-  bottom: -140px;
-}
-
-/* Palm trees – top right */
 .palm {
-  width: 120px;
+  width: 110px;
   top: 30px;
   right: 40px;
+  opacity: 0.9;
 }
 
-/* FOOTER */
-.footer {
-  background: #f7f9fc;
-  padding: 80px 0 30px;
-}
-
-.footer-container {
-  max-width: 1200px;
-  margin: auto;
+/* FOOTER GRID */
+.footer-grid {
   display: grid;
   grid-template-columns: 2fr 1fr 1fr 1fr;
-  gap: 40px;
+  gap: 50px;
+  margin-top: 200px;
 }
 
-.footer-brand h3 {
+.footer-grid h3 {
   font-size: 22px;
   margin-bottom: 14px;
 }
 
-.footer-brand p {
-  color: #777;
-  margin-bottom: 20px;
+.footer-grid h4 {
+  font-size: 16px;
+  margin-bottom: 14px;
 }
 
+.footer-grid p {
+  color: #777;
+  margin-bottom: 10px;
+}
+
+/* SOCIAL ICONS */
 .socials {
   display: flex;
   gap: 12px;
+  margin-top: 20px;
 }
 
-.socials span {
-  width: 36px;
-  height: 36px;
-  background: #fff;
+.socials a {
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
-  display: grid;
-  place-items: center;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
 }
 
-.socials .active {
-  background: #ff7a2f;
+.socials a.active {
+  background: #ff7a3d;
   color: #fff;
 }
-
-/* links */
-.footer-links h4 {
-  margin-bottom: 16px;
-}
-
-.footer-links a {
-  display: block;
-  color: #777;
-  margin-bottom: 10px;
-  font-size: 15px;
-}
-
 /* bottom bar */
 .footer-bottom {
   max-width: 1200px;
@@ -931,6 +936,7 @@ body {
   color: #888;
   font-size: 14px;
 }
+
 /* ================= RESPONSIVE CLEANUP ================= */
 
 /* ---------- LARGE TABLETS (≤ 1024px) ---------- */
@@ -975,6 +981,7 @@ body {
     gap: 30px;
   }
 
+
   /* Testimonial */
   .ts-container {
     flex-direction: column;
@@ -997,7 +1004,7 @@ body {
   }
 
   /* Subscribe */
-  .subscribe-card {
+  /* .subscribe-card {
     width: 100%;
     padding: 60px 40px;
   }
@@ -1010,7 +1017,7 @@ body {
     position: static;
     transform: none;
     margin-top: 12px;
-  }
+  } */
 }
 
 /* ---------- MOBILE (≤ 768px) ---------- */
@@ -1057,8 +1064,8 @@ body {
   }
 
   /* Footer */
-  .footer-container {
-    grid-template-columns: 1fr;
+  /* .footer-container { */
+    /* grid-template-columns: 1fr;
     text-align: center;
   }
 
@@ -1066,7 +1073,7 @@ body {
     flex-direction: column;
     gap: 12px;
     text-align: center;
-  }
+  } */
 }
 
 /* ---------- SMALL MOBILE (≤ 480px) ---------- */
@@ -1096,3 +1103,40 @@ body {
     font-size: 28px;
   }
 }
+
+
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    text-align: center;
+  }
+}
+@media (max-width: 768px) {
+  .subscribe-box {
+    padding: 60px 20px;
+    margin-top: -120px;
+  }
+
+  .subscribe-form button {
+    position: static;
+    transform: none;
+    margin-top: 12px;
+    width: 100%;
+  }
+
+  .subscribe-form input {
+    padding: 16px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 120px;
+  }
+
+  .circle,
+  .palm {
+    display: none; /* cleaner mobile */
+  }
+}
+
